@@ -107,4 +107,4 @@ composer run dev
 
 Keep that terminal open and visit [http://localhost:8000](http://localhost:8000) in your browser. You should see the Laravel welcome page. Press `Ctrl+C` in the terminal to stop the development processes.
 
-If the page does not load, check the output of `composer run dev`, confirm you ran the commands inside `mm24blog`, and verify that `php -m` lists `mbstring` and `pdo_sqlite`.
+If the page does not load, check the output of `composer run dev`, confirm you ran the commands inside `ta24bblog`, and verify that `php -m` lists `mbstring` and `pdo_sqlite`.
