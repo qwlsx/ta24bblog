@@ -1,7 +1,6 @@
 <?php
 
+use App\Http\Controllers\PublicController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('button-demo');
-});
+Route::get('/', [PublicController::class, 'index']);
